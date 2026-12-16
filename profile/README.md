@@ -12,6 +12,6 @@
 
 | Repository | Komit Terbaru | Tanggal |
 | --- | --- | --- |
-| .github | [Update README with organization members](https://github.com/tif-org/.github/commit/5af2d35f3a595b92a5c0989af5cc5f25f84e850b) | 2026-12-14 13:38 |
+| .github | [Update README with organization members](https://github.com/tif-org/.github/commit/e689cda55c9a88e385656b85aeeba996c596539b) | 2026-12-15 19:16 |
 | rekber | [add: signin & signup page](https://github.com/tif-org/rekber/commit/26bc93d0ebfbb6108921d509ecc1c1ebf7528fa4) | 2025-07-13 05:49 |
 
